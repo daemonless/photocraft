@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T00:55:01Z",
+  "generated": "2026-12-08T12:10:17Z",
   "image": "photocraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.24.2",
+      "app_version": "0.24.3",
       "arch": "amd64",
-      "generated": "2026-12-07T00:54:20Z",
+      "generated": "2026-12-08T12:09:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
