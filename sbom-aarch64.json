@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T21:20:56Z",
+  "generated": "2026-12-29T22:24:30Z",
   "image": "photocraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.25.0",
       "arch": "aarch64",
-      "generated": "2026-12-29T21:20:02Z",
+      "generated": "2026-12-29T22:23:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [],
