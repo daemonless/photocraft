@@ -3,7 +3,7 @@ name: photocraft
 x-daemonless:
   title: "PhotoCraft"
   icon: ":material-image-edit:"
-  category: "Photos & Media"
+  category: "Media & Photos"
   description: "Open-source, clean-room reimplementation of Adobe Photoshop in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/photocraft"
   web_url: "https://getartcraft.com/apps/photocraft"
